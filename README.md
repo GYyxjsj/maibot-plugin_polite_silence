@@ -18,7 +18,7 @@
 
 1. 将本目录放入 MaiBot 的 `plugins/` 下。
 2. 在 WebUI 插件页启用「礼貌性沉默」，或确认 `config.toml` 中 `[plugin].enabled = true`。
-3. 主程序版本要求：MaiBot `1.3.x`，`maibot-plugin-sdk >= 2.6.0`。
+3. 主程序版本要求：MaiBot `1.3.x` / `1.4.x`，`maibot-plugin-sdk >= 2.6.0`。
 
 ## 配置
 
